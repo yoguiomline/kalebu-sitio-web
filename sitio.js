@@ -28,7 +28,11 @@
 // dónde abandonan. GA4 dice cuántos tocan WhatsApp; Clarity muestra qué hicieron
 // antes de tocarlo (o de irse). Mientras CLARITY_ID esté vacío no carga nada.
 (function () {
-  const CLARITY_ID = "zearpyilbp"; // Proyecto "Kalebu" en clarity.microsoft.com
+  // APAGADO el 29/11/2026. Microsoft pide no usar Clarity en sitios dirigidos a
+  // menores de 18, y este además es un sitio de salud. No volver a prenderlo sin
+  // que lo decidan las dueñas y sin actualizar privacidad.html.
+  // ID del proyecto, por si se retoma: zearpyilbp
+  const CLARITY_ID = "";
   if (!CLARITY_ID) return;
 
   (function(c,l,a,r,i,t,y){

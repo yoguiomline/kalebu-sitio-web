@@ -575,3 +575,8 @@ p { text-wrap: pretty; }
   .nos-equipo { grid-template-columns: repeat(4, 1fr); }
   .nos-valores { grid-template-columns: repeat(4, 1fr); }
 }
+/* Nosotros: el logo grande en lugar de foto arriba. El PNG tiene fondo blanco
+   puro, por eso el recuadro también es blanco. */
+.nos-logo { background: #fff; aspect-ratio: 1 / 1; box-shadow: var(--shadow); display: grid; place-items: center; }
+.nos-logo img { width: 72%; height: 86%; object-fit: contain; }
+@media (min-width: 920px) { .nos-logo { aspect-ratio: 5 / 6; } }

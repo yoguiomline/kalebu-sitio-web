@@ -228,7 +228,7 @@
           </div>
           <div class="footer-col">
             <h4>Obras sociales</h4>
-            <p>OSDE · Galeno<br>Swiss Medical · OSECAC<br>y más</p>
+            <p>Trabajamos con obra social y particular.<br>Escribinos con el nombre de la tuya<br>y te confirmamos tu caso.</p>
             <a href="/nosotros">Ver formas de pago →</a>
           </div>
         </div>

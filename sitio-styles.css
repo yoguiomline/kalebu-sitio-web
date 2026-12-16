@@ -551,3 +551,27 @@ p { text-wrap: pretty; }
   .home-faq-grid { grid-template-columns: 1fr 1.2fr; gap: 64px; }
 }
 
+
+/* ─── Nosotros 2027 (rediseño 16/12/2026) ─────────────────────── */
+.nos-historia { display: grid; gap: 28px; align-items: start; }
+.nos-equipo { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.nos-equipo article { background: #fff; border-radius: var(--radius); overflow: hidden; padding-bottom: 20px; }
+.nos-equipo img, .nos-mono { width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; display: block; }
+/* Sin foto real todavía: inicial en vez de una foto inventada. */
+.nos-mono { display: grid; place-items: center; background: var(--marca-salvia-soft); color: var(--marca-salvia); font-family: var(--font-display); font-size: 72px; }
+.nos-equipo h3 { font-size: 21px; margin: 16px 18px 2px; }
+.nos-rol { margin: 0 18px 8px; font-size: 13.5px; font-weight: 600; color: var(--secondary); }
+.nos-equipo p:not(.nos-rol) { margin: 0 18px; font-size: 14.5px; color: var(--ink-muted); line-height: 1.5; }
+.nos-pago { display: grid; gap: 16px; justify-items: start; }
+.nos-pago > div { background: #fff; border-radius: var(--radius); padding: 22px 24px; width: 100%; }
+.nos-pago h3 { font-size: 22px; margin-bottom: 4px; }
+.nos-pago p { margin: 0; color: var(--ink-muted); }
+@media (min-width: 700px) {
+  .nos-equipo { grid-template-columns: repeat(3, 1fr); }
+  .nos-valores { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 920px) {
+  .nos-historia { grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 110px); }
+  .nos-equipo { grid-template-columns: repeat(4, 1fr); }
+  .nos-valores { grid-template-columns: repeat(4, 1fr); }
+}

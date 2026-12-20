@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nuestro equipo | Kalebu, espacio terapéutico en Morón</title>
-  <meta name="description" content="Conocé al equipo de Kalebu: psicólogas, musicoterapeuta, terapista ocupacional y psicopedagoga que acompañan a familias de la Zona Oeste." />
+  <meta name="description" content="Conocé al equipo de Kalebu en Morón: psicólogas, fonoaudióloga, psicopedagoga, psicomotricista, musicoterapeuta y terapista ocupacional." />
   <meta name="geo.region" content="AR-B">
   <meta name="geo.placename" content="Morón, Buenos Aires, Argentina">
   <meta name="geo.position" content="-34.6521;-58.6199">
@@ -115,7 +115,7 @@
   <meta property="og:site_name" content="Kalebu">
   <meta property="og:url" content="https://kalebu.com.ar/nosotros">
   <meta property="og:title" content="Nuestro equipo | Kalebu, espacio terapéutico en Morón">
-  <meta property="og:description" content="Conocé al equipo de Kalebu: psicólogas, musicoterapeuta, terapista ocupacional y psicopedagoga que acompañan a familias de la Zona Oeste.">
+  <meta property="og:description" content="Conocé al equipo de Kalebu en Morón: psicólogas, fonoaudióloga, psicopedagoga, psicomotricista, musicoterapeuta y terapista ocupacional.">
   <meta property="og:image" content="https://kalebu.com.ar/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Nosotros · Kalebu Terapéutico">
@@ -124,194 +124,117 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="sitio-styles.css?v=20261011d" />
+  <link rel="stylesheet" href="sitio-styles.css?v=20261220" />
 </head>
 <body data-page="nosotros">
 
   <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-grid">
+  <section class="hero home-hero">
+    <div class="wrap home-hero-in">
       <div>
         <p class="eyebrow">Nosotros</p>
         <h1>Detrás de Kalebu hay un equipo que se volvió familia.</h1>
         <p class="lede">Juntos encontramos el camino. Porque dar el primer paso no es fácil, y por eso te acompañamos con empatía, todos los días. 🤍</p>
+        <div class="hero-cta-row">
+          <a class="btn btn--wa btn--lg" href="https://wa.me/message/PY6KR3HE6FSEK1" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.32-1.95 1.36-.5.04-.97.22-3.27-.68-2.76-1.09-4.5-3.92-4.64-4.1-.13-.18-1.1-1.46-1.1-2.79 0-1.32.69-1.97.94-2.24.24-.27.53-.34.71-.34.18 0 .35 0 .51.01.16.01.39-.06.6.46.24.56.81 1.94.88 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.72 1.18 1.54 1.91 1.06.95 1.95 1.24 2.22 1.38.27.14.43.12.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.6-.14.24.09 1.55.73 1.82.86.27.14.45.2.51.31.07.11.07.63-.17 1.31z"/></svg> Escribinos por WhatsApp</a>
+          <a class="btn btn--outline" href="#equipo">Conocé al equipo</a>
+        </div>
       </div>
-      <img src="hall-kalebu.jpg" alt="La sala de espera de Kalebu, con el mural Cada persona brilla a su manera" style="width:100%; height:100%; min-height:340px; object-fit:cover; object-position:50% 50%; border-radius:var(--radius-lg); display:block;" width="1400" height="1400" fetchpriority="high">
+      <div class="nos-collage" role="img" aria-label="Fotos del equipo de Kalebu: Natalia, Caro, Lara, Flor y Milena">
+        <img src="foto-equipo-natalia.jpg" alt="" width="315" height="700" fetchpriority="high" style="object-position:96% 60%">
+        <img src="foto-equipo-caro.jpg" alt="" width="700" height="556" style="object-position:50% 30%">
+        <img src="foto-equipo-lara.jpg" alt="" width="560" height="700" style="object-position:50% 25%">
+        <img src="foto-equipo-flor.jpg" alt="" width="525" height="700" style="object-position:50% 30%">
+        <img src="foto-equipo-milena.jpg" alt="" width="525" height="700" style="object-position:50% 20%">
+      </div>
     </div>
   </section>
 
-  <!-- HISTORIA: solo texto, a lo ancho -->
+  <!-- HISTORIA -->
   <section class="section">
-    <div class="wrap grid grid--2" style="align-items:start; column-gap:clamp(32px, 6vw, 120px);">
+    <div class="wrap nos-historia">
       <div>
         <p class="eyebrow">Nuestra historia</p>
-        <h2 style="font-size:clamp(30px, 3.4vw, 54px);">Empezó con una amistad y un sueño compartido.</h2>
+        <h2>Empezó con una amistad y un sueño compartido.</h2>
       </div>
-      <div class="stack">
+      <div>
         <p class="lede">Natalia y Mariela se conocieron trabajando, se hicieron amigas y bromeaban con tener algún día su propio espacio.</p>
-        <p class="lede" style="color:var(--ink-muted);">Hace tres años ese sueño se hizo realidad y abrieron Kalebu. Hoy lo comparten con todo un equipo y con cada familia que llega, en un espacio pensado para que estar acá sea accesible para quien lo necesite.</p>
+        <p class="lede" style="margin-top:16px;">Hace tres años ese sueño se hizo realidad y abrieron Kalebu. Hoy lo comparten con todo un equipo y con cada familia que llega, en un espacio pensado para que estar acá sea accesible para quien lo necesite.</p>
       </div>
     </div>
   </section>
 
   <!-- EQUIPO -->
-  <section class="section" style="background:var(--panel);">
+  <section class="section" style="background:var(--panel);" id="equipo">
     <div class="wrap">
-      <div class="center" style="max-width:600px; margin:0 auto 36px;">
-        <p class="eyebrow">El equipo</p>
-        <h2>Las personas que te acompañan.</h2>
-      </div>
-      <div class="team-grid">
-        <div class="member">
-          <img class="member-photo" src="equipo-natalia.jpg" alt="Natalia Bousquet, psicóloga y co-fundadora de Kalebu" width="576" height="720" loading="lazy" decoding="async">
-          <div class="member-body">
-            <div class="member-name">Natalia Bousquet</div>
-            <div class="member-role">Psicóloga</div>
-            <p class="member-bio">Psicoanálisis y psicología general, con experiencia en clínica infantil. Co-fundadora de Kalebu.</p>
-          </div>
-        </div>
-        <div class="member" hidden><!-- Oculta hasta tener la foto de Mariela -->
-          <div class="member-photo ph" role="img" aria-label="Foto Mariela — placeholder"><span class="ph-label" style="font-size:12px;">Foto (placeholder)</span></div>
-          <div class="member-body">
-            <div class="member-name">Mariela</div>
-            <div class="member-role">Psicóloga</div>
-            <p class="member-bio">Lleva la gestión, la administración y el día a día del centro. Co-fundadora de Kalebu.</p>
-          </div>
-        </div>
-        <div class="member" hidden><!-- Oculta hasta tener la foto de Luano -->
-          <div class="member-photo ph" role="img" aria-label="Foto Luano — placeholder"><span class="ph-label" style="font-size:12px;">Foto (placeholder)</span></div>
-          <div class="member-body">
-            <div class="member-name">Luano</div>
-            <div class="member-role">Psicomotricista</div>
-            <p class="member-bio">El cuerpo y el movimiento como forma de expresión. Co-fundador de Kalebu.</p>
-          </div>
-        </div>
-        <div class="member">
-          <img class="member-photo" src="equipo-caro.jpg" alt="Caro, psicóloga de Kalebu" width="880" height="1100" loading="lazy" decoding="async">
-          <div class="member-body">
-            <div class="member-name">Caro</div>
-            <div class="member-role">Psicóloga</div>
-            <p class="member-bio">Parte del equipo de psicología de Kalebu.</p>
-          </div>
-        </div>
-        <div class="member">
-          <img class="member-photo" src="equipo-flor.jpg" alt="Flor, musicoterapeuta de Kalebu" width="880" height="1100" loading="lazy" decoding="async">
-          <div class="member-body">
-            <div class="member-name">Flor</div>
-            <div class="member-role">Musicoterapeuta</div>
-            <p class="member-bio">Trabaja con niños y adolescentes a través del sonido, el juego y la música.</p>
-          </div>
-        </div>
-        <div class="member">
-          <img class="member-photo" src="equipo-milena.jpg" alt="Milena Mazaira, terapista ocupacional de Kalebu" width="880" height="1100" loading="lazy" decoding="async">
-          <div class="member-body">
-            <div class="member-name">Milena Mazaira</div>
-            <div class="member-role">Terapista ocupacional</div>
-            <p class="member-bio">Licenciada en Terapia Ocupacional (UBA). Acompaña a adultos y adultos mayores, y coordina el taller de movimiento.</p>
-          </div>
-        </div>
-        <div class="member">
-          <img class="member-photo" src="equipo-rocio.jpg" alt="Rocío, psicopedagoga de Kalebu" width="637" height="796" loading="lazy" decoding="async">
-          <div class="member-body">
-            <div class="member-name">Rocío</div>
-            <div class="member-role">Psicopedagoga</div>
-            <p class="member-bio">Acompaña los aprendizajes y el recorrido escolar, para que la escuela sea un lugar más amable.</p>
-          </div>
-        </div>
-        <div class="member">
-          <img class="member-photo" src="equipo-lara.jpg" alt="Lara Cantero, fonoaudióloga de Kalebu" width="880" height="1100" loading="lazy" decoding="async">
-          <div class="member-body">
-            <div class="member-name">Lara Cantero</div>
-            <div class="member-role">Fonoaudióloga</div>
-            <p class="member-bio">Parte del equipo de fonoaudiología de Kalebu.</p>
-          </div>
-        </div>
+      <div class="home-titulo"><p class="eyebrow">El equipo</p><h2>Las personas que te acompañan.</h2></div>
+      <div class="nos-equipo">
+        <article><img src="foto-equipo-natalia.jpg" alt="Natalia Bousquet, psicóloga y cofundadora de Kalebu" width="315" height="700" loading="lazy" decoding="async" style="object-position:50% 62%"><h3>Natalia Bousquet</h3><p class="nos-rol">Psicóloga · Cofundadora</p><p>Psicoanálisis y psicología general, con experiencia en clínica infantil.</p></article>
+        <article><div class="nos-mono" aria-hidden="true">M</div><h3>Mariela</h3><p class="nos-rol">Psicóloga · Cofundadora</p><p>Lleva la gestión, la administración y el día a día del centro.</p></article>
+        <article><img src="foto-equipo-caro.jpg" alt="Caro, psicóloga de Kalebu" width="700" height="556" loading="lazy" decoding="async" style="object-position:50% 30%"><h3>Caro</h3><p class="nos-rol">Psicóloga</p><p>Parte del equipo de psicología.</p></article>
+        <article><img src="foto-equipo-lara.jpg" alt="Lara Cantero, fonoaudióloga de Kalebu" width="560" height="700" loading="lazy" decoding="async" style="object-position:50% 25%"><h3>Lara Cantero</h3><p class="nos-rol">Fonoaudióloga</p><p>Parte del equipo de fonoaudiología.</p></article>
+        <article><div class="nos-mono" aria-hidden="true">R</div><h3>Rocío</h3><p class="nos-rol">Psicopedagoga</p><p>Acompaña los aprendizajes y el recorrido escolar, para que la escuela sea un lugar más amable.</p></article>
+        <article><div class="nos-mono" aria-hidden="true">L</div><h3>Luano</h3><p class="nos-rol">Psicomotricista · Cofundador</p><p>El cuerpo y el movimiento como forma de expresión.</p></article>
+        <article><img src="foto-equipo-flor.jpg" alt="Flor, musicoterapeuta de Kalebu" width="525" height="700" loading="lazy" decoding="async" style="object-position:50% 25%"><h3>Flor</h3><p class="nos-rol">Musicoterapeuta</p><p>Trabaja con niños y adolescentes a través del sonido, el juego y la música.</p></article>
+        <article><img src="foto-equipo-milena.jpg" alt="Milena Mazaira, terapista ocupacional de Kalebu" width="525" height="700" loading="lazy" decoding="async" style="object-position:50% 20%"><h3>Milena Mazaira</h3><p class="nos-rol">Terapista ocupacional</p><p>Licenciada en Terapia Ocupacional (UBA). Acompaña a adultos y adultos mayores, y coordina el taller de movimiento.</p></article>
       </div>
     </div>
   </section>
 
   <!-- PROFESIONES -->
-  <section class="section section--tight">
+  <section class="section">
     <div class="wrap">
-      <div class="center" style="max-width:600px; margin:0 auto 36px;">
-        <p class="eyebrow">Nuestras profesiones</p>
-        <h2>Una mirada interdisciplinaria.</h2>
-      </div>
-      <div class="grid grid--3">
-        <div class="card card--panel"><h3 style="font-size:21px;">Psicología</h3><p>Acompañamiento emocional en cada etapa de la vida.</p></div>
-        <div class="card card--panel"><h3 style="font-size:21px;">Fonoaudiología</h3><p>Lenguaje, habla, voz y deglución.</p></div>
-        <div class="card card--panel"><h3 style="font-size:21px;">Psicopedagogía</h3><p>Apoyo a los aprendizajes y al recorrido escolar.</p></div>
-        <div class="card card--panel"><h3 style="font-size:21px;">Psicomotricidad</h3><p>El cuerpo y el movimiento como forma de expresión.</p></div>
-        <div class="card card--panel"><h3 style="font-size:21px;">Musicoterapia</h3><p>La música como puente para comunicar y conectar.</p></div>
-        <div class="card card--panel"><h3 style="font-size:21px;">Terapia Ocupacional</h3><p>Autonomía y bienestar en el día a día.</p></div>
+      <div class="home-titulo"><p class="eyebrow">Nuestras profesiones</p><h2>Una mirada interdisciplinaria.</h2></div>
+      <div class="home-esp">
+        <a href="/psicologia"><b>01</b><h3>Psicología</h3><p>Acompañamiento emocional en cada etapa de la vida.</p></a>
+        <a href="/fonoaudiologia"><b>02</b><h3>Fonoaudiología</h3><p>Lenguaje, habla, voz y deglución.</p></a>
+        <a href="/psicopedagogia"><b>03</b><h3>Psicopedagogía</h3><p>Apoyo a los aprendizajes y al recorrido escolar.</p></a>
+        <a href="/psicomotricidad"><b>04</b><h3>Psicomotricidad</h3><p>El cuerpo y el movimiento como forma de expresión.</p></a>
+        <a href="/musicoterapia"><b>05</b><h3>Musicoterapia</h3><p>La música como puente para comunicar y conectar.</p></a>
+        <a href="/terapia-ocupacional"><b>06</b><h3>Terapia ocupacional</h3><p>Autonomía y bienestar en el día a día.</p></a>
       </div>
     </div>
   </section>
 
   <!-- OBRAS SOCIALES Y FORMAS DE PAGO -->
-  <section class="section section--tight" style="background:var(--panel);">
-    <div class="wrap">
-      <div class="center" style="max-width:600px; margin:0 auto 36px;">
+  <section class="section" style="background:var(--panel);" id="pago">
+    <div class="wrap nos-historia">
+      <div>
         <p class="eyebrow">Obras sociales y formas de pago</p>
         <h2>Que el costo no sea una barrera.</h2>
-        <p class="lede" style="margin-top:14px;">Trabajamos con obra social y de manera particular. Muchas obras sociales reintegran parte de las sesiones. Escribinos y vemos juntos la mejor opción para vos.</p>
+        <p class="lede" style="margin-top:14px;">Trabajamos con obra social y de manera particular. Muchas obras sociales reintegran parte de las sesiones.</p>
       </div>
-      <div class="grid grid--2" style="align-items:start;">
-        <div class="card">
-          <span class="card-ico card-ico--green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/></svg></span>
-          <h3>Obras sociales</h3>
-          <p style="margin-bottom:16px;">Atendemos por las principales obras sociales y prepagas:</p>
-          <div class="coverage-chips">
-            <span class="chip">OSDE</span>
-            <span class="chip">Galeno</span>
-            <span class="chip">Swiss Medical</span>
-            <span class="chip">OSECAC</span>
-            <span class="chip">y más</span>
-          </div>
-          <p style="margin-top:16px; font-size:14.5px;">¿No ves la tuya? Consultanos: muchas reintegran parte de las sesiones.</p>
-        </div>
-        <div class="card">
-          <span class="card-ico card-ico--green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg></span>
-          <h3>Formas de pago</h3>
-          <div class="values" style="grid-template-columns:1fr; gap:10px; margin-top:6px;">
-            <div class="value" style="background:var(--panel); padding:14px 16px;"><span class="value-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Particular</strong><span>Efectivo o transferencia.</span></div></div>
-            <div class="value" style="background:var(--panel); padding:14px 16px;"><span class="value-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Obra social</strong><span>Con reintegro según tu cobertura.</span></div></div>
-          </div>
-        </div>
+      <div class="nos-pago">
+        <div><h3>Obra social</h3><p>La cobertura depende de tu obra social y de la especialidad. Escribinos con el nombre de la tuya y te confirmamos tu caso.</p></div>
+        <div><h3>Particular</h3><p>Efectivo o transferencia.</p></div>
+        <a class="btn btn--outline" href="https://wa.me/5491173664757?text=Hola!%20Quisiera%20consultar%20si%20trabajan%20con%20mi%20obra%20social." target="_blank" rel="noopener">Consultar por mi obra social</a>
       </div>
     </div>
   </section>
 
   <!-- EN QUÉ CREEMOS -->
-  <section class="section" style="background:var(--panel);">
-    <div class="wrap" style="display:grid; gap:32px;">
-      <div style="max-width:600px;">
-        <p class="eyebrow">En qué creemos</p>
-        <h2>Nuestros valores.</h2>
-      </div>
-      <div class="values">
-        <div class="value"><span class="value-dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg></span><div><strong>Sostén y apoyo</strong><span>Al lado tuyo en cada paso.</span></div></div>
-        <div class="value"><span class="value-dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/></svg></span><div><strong>Confianza</strong><span>Un vínculo seguro para ser uno mismo.</span></div></div>
-        <div class="value"><span class="value-dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div><strong>Libertad</strong><span>Tu ritmo, tus tiempos.</span></div></div>
-        <div class="value"><span class="value-dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><strong>Seguridad</strong><span>Un espacio confidencial y cuidado.</span></div></div>
-      </div>
-      <div class="quote">
-        “Si Kalebu no es la mejor opción para tu caso, te lo decimos y te derivamos con quien realmente necesites.”
-        <small>— La honestidad es parte de cómo cuidamos.</small>
-      </div>
+  <section class="section">
+    <div class="wrap">
+      <div class="home-titulo"><p class="eyebrow">En qué creemos</p><h2>Nuestros valores.</h2></div>
+      <ol class="home-pasos nos-valores">
+        <li><h3>Sostén y apoyo</h3><p>Al lado tuyo en cada paso.</p></li>
+        <li><h3>Confianza</h3><p>Un vínculo seguro para ser uno mismo.</p></li>
+        <li><h3>Libertad</h3><p>Tu ritmo, tus tiempos.</p></li>
+        <li><h3>Seguridad</h3><p>Un espacio confidencial y cuidado.</p></li>
+      </ol>
+      <p class="home-compromiso">“Si Kalebu no es la mejor opción para tu caso, te lo decimos y te derivamos con quien realmente necesites.”</p>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="section">
+  <section class="section" style="padding-top:0;">
     <div class="wrap">
-      <div class="ctaband">
-        <h2>Conocenos en una primera consulta.</h2>
-        <p>La mejor forma de saber si somos para vos es conocernos. Escribinos por WhatsApp y coordinamos sin compromiso.</p>
-        <a class="btn btn--wa btn--lg" href="https://wa.me/message/PY6KR3HE6FSEK1" target="_blank" rel="noopener">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.32-1.95 1.36-.5.04-.97.22-3.27-.68-2.76-1.09-4.5-3.92-4.64-4.1-.13-.18-1.1-1.46-1.1-2.79 0-1.32.69-1.97.94-2.24.24-.27.53-.34.71-.34.18 0 .35 0 .51.01.16.01.39-.06.6.46.24.56.81 1.94.88 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.72 1.18 1.54 1.91 1.06.95 1.95 1.24 2.22 1.38.27.14.43.12.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.6-.14.24.09 1.55.73 1.82.86.27.14.45.2.51.31.07.11.07.63-.17 1.31z"/></svg>
-          Conocenos sin compromiso
-        </a>
+      <div class="ctaband home-banda">
+        <div>
+          <h2>Conocenos en una primera consulta.</h2>
+          <p>La mejor forma de saber si somos para vos es conocernos. Escribinos por WhatsApp y coordinamos sin compromiso.</p>
+        </div>
+        <a class="btn btn--wa btn--lg" href="https://wa.me/message/PY6KR3HE6FSEK1" target="_blank" rel="noopener">Conocenos sin compromiso</a>
       </div>
     </div>
   </section>
